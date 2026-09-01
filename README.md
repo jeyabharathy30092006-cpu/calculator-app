@@ -4,7 +4,8 @@ A simple and user-friendly **Calculator Web Application** built using HTML, CSS,
 
 ## 🚀 Live Demo
 
-[View Live Calculator](https://jeyabharathy30092006-cpu.github.io/calculator-app/)
+[View Live Calculator]
+(https://jeyabharathy30092006-cpu.github.io/calculator-app/)
 
 ## ✨ Features
 
